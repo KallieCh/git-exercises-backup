@@ -1,3 +1,4 @@
 Line 1: Beginning updated
 Line 2: Middle changed
 Line 3: End updated
+Line 4: The End.
